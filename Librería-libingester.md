@@ -5,8 +5,8 @@ La librería cuenta con un [GitHub](https://github.com/endlessm/libingester) y u
 ## Tipos de articulo
 Se debe considerar que actualmente existen dos tipos de template para la ingestión uno para paginas que tienen una estructura tipo Blog y otro para Noticias. 
 
-`new libingester.NewsArticle(); 
-new libingester. BlogArticle();`
+<pre>new libingester.NewsArticle(); 
+new libingester. BlogArticle();</pre>
 
 Adicional se pueden crear asset relacionados a las imagenes y videos, los cuales pueden encontrarse de forma incrustada en el articulo o como articulo separado (Solo los videos) 
 
