@@ -1,3 +1,0 @@
-La librería para realizar ingestión se llama (libingester)[https://www.npmjs.com/package/libingester] y esta disponible como una librería de (NPM)[https://www.npmjs.com/package/libingester]
-
-La librería cuenta con un (GitHub)[https://github.com/endlessm/libingester] y un pequeño (Wiki)[https://github.com/endlessm/libingester/wiki] de aspectos generales que se deben de considerar al momento de ingestar. 
