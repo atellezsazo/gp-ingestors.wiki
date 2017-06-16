@@ -6,14 +6,14 @@ La librería cuenta con un [GitHub](https://github.com/endlessm/libingester) y u
 Se debe considerar que actualmente existen dos tipos de template para la ingestión uno para paginas que tienen una estructura tipo Blog y otro para Noticias. 
 
 `new libingester.NewsArticle();
-`new libingester. BlogArticle();`
+new libingester. BlogArticle();`
 
 Adicional se pueden crear asset relacionados a las imagenes y videos, los cuales pueden encontrarse de forma incrustada en el articulo o como articulo separado (Solo los videos) 
 
 Se debe utilizar las siguientes funciones para hacer la descarga del contenido:
 
 `new libingester.VideoAsset();
-`new libingester.ImageAsset();`
+new libingester.ImageAsset();`
 
 Los post contienen definido en cada tarea el tipo de fuentes que se tienen que utilizar y se debe agregar como un parametro de metadata 
 
@@ -25,7 +25,36 @@ La información es muy variada pero deben considerarse los campos que se encuent
 
 ## Uso de imágenes, rss, contenido HTML y videos incrustados 
 
-Las imágenes y videos incrustados deben descargarse usando las utilidades disponibles en la librería. * 
+Las imágenes y videos incrustados deben descargarse usando las utilidades disponibles en la librería. 
+
+1. `fetch_rss_entries` 
+
+Herramienta para uso de RSS 
+
+2. `encode_uri`
+
+Normalizador de URLs
+
+3. `download_img`
+
+Reemplaza una imagen a partir de un objeto cheerio
+
+4. `download_image`
+
+Descarga una imagen de una URL
+
+5. `get_embedded_video_asset`
+
+Reemplaza un video incrustado, en un iframe 
+
+6. `get_doc_base_uri`
+
+Obtiene base_uri de un asset 
+
+7. `fetch_html`
+
+Descarga DOM de una pagina HTML como un objeto cheerio 
+
 
 
 
