@@ -50,8 +50,8 @@ Etiqueta del revisor PR: Link del PR @wgree...
 Etiqueta del generador de Apps (Blog y News) @ugar... @tchx...
 Subscription ID: xxxxx
 Shard URL: xxxxxxx
-<pre> 
+</pre> 
 
-2. Si la tarea tiene cambios solo se debe volver a comentar con el PR si amerita y el nuevo Shard URL 
+2. Si la tarea tiene cambios solo se debe volver a comentar con el PR (si fuese nuevo) y el nuevo Shard URL 
 
 3. Mover a test o code review 
