@@ -26,7 +26,7 @@ _Se debe tener cuidado con los espacios, identaciones_
 
 4. El hatch generado sin errores debe ser subido a la plataforma para obtener Shard URL y Subscription ID 
 
-Pasos en [Portal Soma](portal.dev-blue.soma.endless-cloud.com)
+Pasos en [Portal Soma](https://portal.dev-blue.soma.endless-cloud.com/applications/113#4)
 
 1. Crear una aplicación (En caso que no exista) 
 
