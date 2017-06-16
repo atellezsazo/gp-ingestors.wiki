@@ -59,7 +59,7 @@ Descarga DOM de una pagina HTML como un objeto cheerio
 
 Es necesario crear un Hatch de esta manera luego de la ingestión de todas las páginas mediante un `Promise` se debe cerrar el hatch 
 
-<pre>const hatch = new libingester.Hatch('hipwee', { argv: process.argv.slice(2) });
+<pre>const const hatch = new libingester.Hatch('alodita', 'en');
    rss2json.load(FEED_RSS, (err, rss) =>
         Promise.all(rss.items.map(item => ingest_article(hatch, item)))
         .then(() => hatch.finish())
