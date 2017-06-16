@@ -12,8 +12,8 @@ Adicional se pueden crear asset relacionados a las imagenes y videos, los cuales
 
 Se debe utilizar las siguientes funciones para hacer la descarga del contenido:
 
-`new libingester.VideoAsset();
-new libingester.ImageAsset();`
+<pre>new libingester.VideoAsset();
+new libingester.ImageAsset();</pre>
 
 Los post contienen definido en cada tarea el tipo de fuentes que se tienen que utilizar y se debe agregar como un parametro de metadata 
 
@@ -59,11 +59,11 @@ Descarga DOM de una pagina HTML como un objeto cheerio
 
 Es necesario crear un Hatch de esta manera luego de la ingestión de todas las páginas mediante un `Promise` se debe cerrar el hatch 
 
-`const hatch = new libingester.Hatch('hipwee', { argv: process.argv.slice(2) });
+<pre>const hatch = new libingester.Hatch('hipwee', { argv: process.argv.slice(2) });
    rss2json.load(FEED_RSS, (err, rss) =>
         Promise.all(rss.items.map(item => ingest_article(hatch, item)))
         .then(() => hatch.finish())
- );`
+ );</pre>
 
 
 
