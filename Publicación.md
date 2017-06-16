@@ -41,7 +41,7 @@ Pasos en [Portal Soma](portal.dev-blue.soma.endless-cloud.com)
 6. El Subscription ID se obtiene de `Distribution > view subscription` El valor se copia desde la URL 
 
 
-En Phabricator se debe:
+En Phabricator:
 
 1. Poner en Phabricator 
 
@@ -53,3 +53,5 @@ Shard URL: xxxxxxx
 <pre> 
 
 2. Si la tarea tiene cambios solo se debe volver a comentar con el PR si amerita y el nuevo Shard URL 
+
+3. Mover a test o code review 
