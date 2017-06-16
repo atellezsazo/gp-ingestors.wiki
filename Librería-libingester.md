@@ -55,6 +55,16 @@ Obtiene base_uri de un asset
 
 Descarga DOM de una pagina HTML como un objeto cheerio 
 
+## Hatch
+
+Es necesario crear un Hatch de esta manera luego de la ingestión de todas las páginas mediante un `Promise` se debe cerrar el hatch 
+
+`const hatch = new libingester.Hatch('hipwee', { argv: process.argv.slice(2) });
+   rss2json.load(FEED_RSS, (err, rss) =>
+        Promise.all(rss.items.map(item => ingest_article(hatch, item)))
+        .then(() => hatch.finish())
+ );`
+
 
 
 
